@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Greenden</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <!--Responsive Navbar-->
+    <nav class="bg-green-200 p-3 flex flex-wrap items-center justify-between shadow-xl sticky top-0 z-10">
+        <a href="./index.html" class="flex items-center gap-1 text-green-800 md:gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"
+                class="h-6 w-6 md:h-8 md:w-8">
+                <path d="M12 2C7 6 4 10 4 14a8 8 0 0 0 16 0c0-4-3-8-8-12Z" />
+                <path d="M12 8v13" stroke="#bbf7d0" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+            <span class="font-['Pacifico'] text-2xl md:text-3xl">Greenden</span>
+        </a>
+        
+
+
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+            id="menu-btn" class="w-6 h-6 p-1 rounded md:hidden inline transition hover:bg-green-300 hover:shadow-2xl">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+        </svg>
+
+        <ul id="menu" class="hidden w-full flex-col gap-3 text-gray-600 md:flex md:w-auto md:flex-row md:gap-5">
+            <li>
+                <a class="hover:underline text-black" href="./index.html">Home</a>
+            </li>
+            <li>
+                <a class="hover:underline text-black" href="./product.html">Products</a>
+            </li>
+            <li>
+                <a class="hover:underline text-black" href="./contact.html">Contact</a>
+            </li>
+        </ul>
+
+    </nav>
+    <script src="./script.js" defer></script>
+
+    <!--Title-->
+    <section>
+        <h1 class="font-bold flex justify-center text-3xl mt-10">Our Products</h1>
+        <div class="mx-auto my-4 flex w-4/5 gap-2 md:my-8 md:w-1/2">
+            <input type="text" placeholder="Search for a products..."
+                class="w-full rounded border border-black p-2 text-sm md:p-3 md:text-base">
+            <button
+                class="rounded bg-black px-3 text-sm text-white md:px-5 md:text-base hover:shadow-2xl">Search</button>
+        </div>
+    </section>
+
+    <!--Products section-->
+    <!--Products-->
+    <section class="px-8 py-4 text-center md:px-16">
+        <div class="grid grid-cols-2 gap-4 md:grid-cols-4 md:gap-12">
+
+            <div>
+                <img src="./images/product_1.png" alt="Star Window Plant"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Star Window Plant</h2>
+                <p>$20</p>
+            </div>
+
+            <div>
+                <img src="./images/product_2.png" alt="Ox Tongue"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Money Plant</h2>
+                <p>$25</p>
+            </div>
+
+            <div>
+                <img src="./images/product_3.png" alt="Lumpy Cactus"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Snake Plant</h2>
+                <p>$30</p>
+            </div>
+
+            <div>
+                <img src="./images/product_4.png" alt="Zebra Haworthia"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Peace Lily</h2>
+                <p>$23</p>
+            </div>
+
+            <div>
+                <img src="./images/product_5.png" alt="Money Plant"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Dumb Cane</h2>
+                <p>$15</p>
+            </div>
+
+            <div>
+                <img src="./images/product_6.png" alt="Snake Plant"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Aloe Vera</h2>
+                <p>$22</p>
+            </div>
+
+            <div>
+                <img src="./images/product_7.png" alt="Peace Lily"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Spider Plant</h2>
+                <p>$28</p>
+            </div>
+
+            <div>
+                <img src="./images/product_8.png" alt="Jade Plant"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Rubber Plant</h2>
+                <p>$18</p>
+            </div>
+
+            <div>
+                <img src="./images/product_9.png" alt="Aloe Vera"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Jade Plant</h2>
+                <p>$16</p>
+            </div>
+
+            <div>
+                <img src="./images/product_10.png" alt="Spider Plant"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>fiddle Leaf Fig</h2>
+                <p>$19</p>
+            </div>
+
+            <div>
+                <img src="./images/product_11.png" alt="Rubber Plant"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Bamboo Palm</h2>
+                <p>$32</p>
+            </div>
+
+            <div>
+                <img src="./images/product_12.png" alt="ZZ Plant"
+                    class="mx-auto w-28 transition hover:-translate-y-2 hover:shadow-xl md:w-36">
+                <h2>Hot Paris Rose</h2>
+                <p>$27</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!--Footer-->
+    <section class="flex flex-col gap-3 bg-green-200 p-5 md:gap-5 md:p-10">
+        <h1 class="text-2xl font-bold md:text-4xl">Greenden</h1>
+        <p class="text-sm md:text-base">Brings Fresh, easy-care indoor plants and pots to your home, so every corner
+            feels alive.</p>
+        <p class="text-sm md:text-base">@2026 Greenden.com</p>
+    </section>
+
+</body>
+
+</html>
